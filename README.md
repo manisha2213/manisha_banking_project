@@ -93,10 +93,10 @@ Select your Function App in Azure to push the ingestion function.
 
 6) Day-1 Completion Summary
 
-✔ ADLS Gen2-enabled Storage Account created
-✔ Raw containers for transactions, customers, ATM, UPI created
-✔ Event Grid configured for blob upload notifications
-✔ Service Bus namespace and ingestion queue created
-✔ Azure Function App created with Event Grid Trigger template
-✔ Local function project initialized in VS Code
-✔ Application deployed to Azure Function App
+* ADLS Gen2-enabled Storage Account created
+*  Raw containers for transactions, customers, ATM, UPI created
+* Event Grid configured for blob upload notifications
+* Service Bus namespace and ingestion queue created
+* Azure Function App created with Event Grid Trigger template
+* Local function project initialized in VS Code
+  *Application deployed to Azure Function App
